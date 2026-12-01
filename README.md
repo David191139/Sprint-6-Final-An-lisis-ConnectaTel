@@ -1,4 +1,4 @@
-# Sprint-6-Final-An-lisis-ConnectaTel
+# Sprint_6_Final_Analisis_ConnectaTel
 Evaluación del comportamiento de los clientes en empresa de telecomunicaciones en LATAM
 
 - El objetivo del proyecto es evaluar el comportamiento de los clientes de una empresa de telecomunicaciones en Latinoamérica, ConnectaTel en el año 2024. Respondiendo a las preguntas:
